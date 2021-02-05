@@ -16,20 +16,20 @@
 * request body
   ```
   {
-      "title": {{String}},
-      "description": {{String}},
-      "logoUrl": {{String}},
-      "githubIdentifier": {{Long}},
-      "password": {{String}},
-      "serviceLink": {{String}},
-      "githubLink": {{String}},
-      "organizationId": {{Long}},
-      "category": {{String}},
-      "period": {{String}},
-      "contributors": [{{contributor}}, ...],
-      "email": {{String}},
-      "techStackIds": [{{Long}}, ...],
-      "pushedAt": {{LocalDateTime}},
+    "title": "칵테일픽",
+    "description": "칵테일 추천 서비스",
+    "logoUrl": "https://github.com/woowacourse-teams/2020-6rinkers/blob/dev/front/public/image/logo/CocktailPick_logo_FullName_white.png",
+    "githubIdentifier": 1,
+    "password": "password486",
+    "serviceLink": "https://cocktailpick.com",
+    "githubLink": "https://github.com/sypark9646/springGithubAPITest",
+    "organizationId": 1,
+    "category": "WEB",
+    "period": "LESS_THAN_SIX_MONTHS",
+    "contributors": [{"githubIdentifier": 11142, "username": "toneyparky"}, {"githubIdentifier": 2212, "username": "toney123"}],
+    "email": "toney@naver.com",
+    "techStackIds": [1,2, 3,4,5,6,7, 10],
+    "pushedAt": "2021-02-04T16:15:30"
   }
   ```
 
