@@ -19,29 +19,36 @@
       "title": {{String}},
       "description": {{String}},
       "logoUrl": {{String}},
-      "githubIdentifier": {{String}},
+      "githubIdentifier": {{Long}},
       "password": {{String}},
-      "serviceLink": {{Long}},
-      "githubLink": [],
+      "serviceLink": {{String}},
+      "githubLink": {{String}},
       "organizationId": {{Long}},
-      "organizationId": {{Long}},
-      "organizationId": {{Long}},
-      "organizationId": {{Long}},
-      "organizationId": {{Long}},
-      "organizationId": {{Long}},
+      "category": {{String}},
+      "period": {{String}},
+      "contributors": [{{contributor}}, ...],
+      "email": {{String}},
+      "techStackIds": [{{Long}}, ...],
+      "pushedAt": {{LocalDateTime}},
   }
   ```
 
   |Field|Type|Description|Example|Required|
   |-----|----|-----------|-------|--------|
-  |userId|String|카카오톡에서 받아오는 유저 oauthId||O|
-  |userName|String|카카오톡에서 받아오는 유저 이름||O|
-  |email|String|카카오톡에서 받아오는 유저 이메일||O|
-  |accessToken|String|로그인 토큰||O|
-  |nickName|String|유저 닉네임(중복X)||O|
-  |address|Long|위치||O|
-  |category|Long List|관심 종목||O|
-  |intro|String|자기소개||O|
+  |title|String|Toy 제목|title: "토이랜드"|O|
+  |description|String|Toy 설명|description: "토이프로젝트 큐레이팅 웹 서비스"|O|
+  |logoUrl|String|Toy 로고 Url|logoUrl: "https://avatars.githubusercontent.com/u/69037013?v=4"||
+  |githubIdentifier|Long|github 고유 레포지토리 식별자|githubIdentifier=123123|O|
+  |password|String|Toy 비밀번호|password: "password486"|O|
+  |serviceLink|String|토이 프로젝트 서비스 주소|serviceLink: "https://toy-land.co.kr"|O|
+  |githubLink|String|토이 프로젝트 깃헙 레포지토리|githubLink: "https://github.com/toy-land/backend"|O|
+  |organizationId|Long|소속 id|organizationId: 1|O|
+  |category|String|카테고리|category: "AI"|O|
+  |period|String|개발 기간|period: "1주 이내"|O|
+  |contributors|List contributor|기여자들|contributors:[{githubIdentifier: 123123, username: "toneyparky"}, ...]|O|
+  |email|String|이메일|email: "toney@naver.com"||
+  |techStackIds|List Long|기술 스택 아이디들|techStackIds: [1, 34, 88]|O|
+  |pushedAt|LocalDateTime|최신 푸쉬 시간|"pushedAt": "2021-02-04T16:15:30"|O|
 
 ### Response
 
